@@ -1,6 +1,6 @@
 # grocery_app
 
-A new Flutter project.
+A Flutter grocery app with Firebase.
 
 ## Getting Started
 
